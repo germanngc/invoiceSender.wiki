@@ -13,3 +13,4 @@ Enjoy.
 
 * [Home](https://github.com/germanngc/invoiceSender/wiki/Home)
 * [1.0 Installation](https://github.com/germanngc/invoiceSender/wiki/1.0-Installation-(Localhost))
+* [2.0 Data Modeling](https://github.com/germanngc/invoiceSender/wiki/2.0-Data-Modeling)
