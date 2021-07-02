@@ -1,0 +1,1 @@
+Copyrights 2018-2021 [Nina Code](https://ninacode.mx)
